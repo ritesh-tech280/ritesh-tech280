@@ -93,7 +93,7 @@ https://apna-dukaan.vercel.app/
 
 ---
 
-### 📊 GitScope
+###  GitScope
 
 GitHub Profile Analyzer
 
