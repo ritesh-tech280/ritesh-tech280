@@ -84,7 +84,7 @@ Modern Shop management platform built with **Next.js, TypeScript and Firebase**
 
 - Authentication
 - Customer & credit Management 
-- Invoice Management
+- Require Management
 - WhatsApp Sharing
 - Firebase Backend
 
